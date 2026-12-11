@@ -120,7 +120,18 @@ h1 span{color:var(--blue)}
 .bar i{display:block;height:100%}
 .f .bar i,.bar.f i{background:var(--purple)}.bar.i i{background:var(--blue)}
 .tw{overflow-x:auto}
-@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}.cmp{grid-template-columns:1fr}}
+.cmp{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:stretch}
+.hero{border:1px solid #bbf7d0;background:var(--green-bg);border-radius:12px;padding:16px 18px}
+.hero .k{font-size:12.5px;font-weight:700;color:var(--green-d)}
+.hero .v{font-size:34px;font-weight:800;color:var(--green-d);line-height:1.1;margin:4px 0}
+.hero .s{font-size:13.5px;color:var(--muted)}
+.prog{position:relative;height:10px;border-radius:5px;background:#fff;margin:12px 0 6px;overflow:visible}
+.prog i{position:absolute;left:0;top:0;height:100%;border-radius:5px}
+.prog .a{background:#86efac}.prog .b{background:var(--green)}
+.prog .t{position:absolute;top:-4px;width:2px;height:18px;background:var(--orange)}
+.lg{font-size:12px;color:var(--soft)}
+.ok{color:var(--green-d);font-weight:700}.miss{color:var(--orange);font-weight:700}
 </style>
 </head>
 <body>
@@ -130,6 +141,7 @@ h1 span{color:var(--blue)}
   <h1>Duyệt template <span>SMS Brandname</span></h1>
   <div class="meta">
     <span class="pill">Baseline: <b>12/12/2026</b></span>
+    <span class="pill" style="background:var(--green-bg);border-color:#bbf7d0;color:var(--green-d)">So với 1/12: <b style="color:var(--green-d)">+25,3 điểm % · Đạt mục tiêu</b></span>
     <span class="pill">Phụ trách: <b>Team Customer Platform</b></span>
   </div>
 
@@ -146,7 +158,31 @@ h1 span{color:var(--blue)}
   </div>
 
   <div class="card sec">
-    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10"/></svg></span><h2>Baseline theo loại template</h2><span class="no">02</span></div>
+    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></span><h2>Tiến độ so với tuần trước</h2><span class="no">02</span></div>
+    <div class="body">
+      <div class="cmp">
+        <div class="hero">
+          <div class="k">Tổng lượt duyệt FTI + Infobip</div>
+          <div class="v">1,2% → 26,5%</div>
+          <div class="s"><b class="ok">+25,3 điểm %</b> so với 1/12, mục tiêu +20 điểm % mỗi tuần.<br>5/404 lượt duyệt ngày 1/12 → 113/426 lượt duyệt ngày 12/12.</div>
+          <div class="prog"><i class="b" style="width:26.5%"></i><i class="a" style="width:1.2%"></i><span class="t" style="left:21.2%"></span></div>
+          <div class="lg">Vạch cam: mục tiêu 21,2% (1,2% + 20 điểm %). Lượt duyệt = số template × 2 đối tác.</div>
+        </div>
+        <div>
+          <table class="bt">
+            <tr><th>Đối tác</th><th>1/12</th><th>12/12</th><th>Tăng</th></tr>
+            <tr><td>FTI</td><td>5 · 2,5%</td><td>41 · 19,2%</td><td>+16,7 điểm %</td></tr>
+            <tr><td>Infobip</td><td>0 · 0,0%</td><td>72 · 33,8%</td><td>+33,8 điểm %</td></tr>
+            <tr class="tt"><td>FTI + Infobip</td><td>5 · 1,2%</td><td>113 · 26,5%</td><td class="ok">+25,3 điểm %</td></tr>
+          </table>
+          <p class="lg" style="margin:10px 0 0">Tổng template 202 (1/12) → 213 (12/12), thêm 11 template bổ sung. Đã đăng ký đạt 100% ở cả 2 mốc. Điểm kẹt: FTI nhóm Chứa link 3/63 không đổi; Infobip nhóm Nội dung thường 0/114.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card sec">
+    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10"/></svg></span><h2>Baseline theo loại template</h2><span class="no">03</span></div>
     <div class="body tw">
       <table class="bt">
         <tr><th></th><th></th><th></th><th></th><th class="grp f" colspan="2">FTI</th><th class="grp i" colspan="2">Infobip</th></tr>
