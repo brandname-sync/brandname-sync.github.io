@@ -103,35 +103,30 @@ h1 span{color:var(--blue)}
 @media(max-width:860px){h1{font-size:30px}.asks,.cols{grid-template-columns:1fr}}
 </style>
 <style>
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpis{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:14px}
 .kpi{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .kpi .k{font-size:12.5px;font-weight:600;color:var(--soft)}
-.kpi .v{font-size:28px;font-weight:800;margin:2px 0 0;font-variant-numeric:tabular-nums}
+.kpi .v{font-size:30px;font-weight:800;margin:2px 0 0;font-variant-numeric:tabular-nums;line-height:1.2}
+.kpi .v small{font-size:15px;font-weight:600;color:var(--soft)}
 .kpi .s{font-size:13px;color:var(--muted)}
-.kpi.b .v{color:var(--blue)}.kpi.p .v{color:var(--purple)}.kpi.g .v{color:var(--green-d)}
+.kpi.main{background:var(--green-bg);border-color:#bbf7d0}.kpi.main .k,.kpi.main .v{color:var(--green-d)}
+.kpi.p .v{color:var(--purple)}.kpi.b .v{color:var(--blue)}
 .bt{width:100%;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}
 .bt th{font-size:12.5px;font-weight:600;color:var(--soft);text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
-.bt td{text-align:right;padding:10px;border-bottom:1px solid var(--line)}
+.bt td{text-align:right;padding:11px 10px;border-bottom:1px solid var(--line)}
 .bt th:first-child,.bt td:first-child{text-align:left;padding-left:0}
 .bt tr.tt td{font-weight:700;border-bottom:0}
-.bt .grp{text-align:center;border-bottom:0;padding-bottom:0}
-.bt .grp.f{color:var(--purple)}.bt .grp.i{color:var(--blue)}
-.bar{display:inline-block;vertical-align:middle;width:56px;height:6px;border-radius:3px;background:var(--grey-bg);margin-left:8px;overflow:hidden}
-.bar i{display:block;height:100%}
-.f .bar i,.bar.f i{background:var(--purple)}.bar.i i{background:var(--blue)}
-.tw{overflow-x:auto}
-@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}.cmp{grid-template-columns:1fr}}
-.cmp{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:stretch}
-.hero{border:1px solid #bbf7d0;background:var(--green-bg);border-radius:12px;padding:16px 18px}
-.hero .k{font-size:12.5px;font-weight:700;color:var(--green-d)}
-.hero .v{font-size:34px;font-weight:800;color:var(--green-d);line-height:1.1;margin:4px 0}
-.hero .s{font-size:13.5px;color:var(--muted)}
-.prog{position:relative;height:10px;border-radius:5px;background:#fff;margin:12px 0 6px;overflow:visible}
-.prog i{position:absolute;left:0;top:0;height:100%;border-radius:5px}
-.prog .a{background:#86efac}.prog .b{background:var(--green)}
-.prog .t{position:absolute;top:-4px;width:2px;height:18px;background:var(--orange)}
-.lg{font-size:12px;color:var(--soft)}
-.ok{color:var(--green-d);font-weight:700}.miss{color:var(--orange);font-weight:700}
+.bt .pc{color:var(--soft);font-size:13px;display:inline-block;min-width:52px}
+.up{color:var(--green-d);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.blk{font-size:13px;font-weight:700;color:var(--soft);margin:0 0 6px}
+.kt{list-style:none;margin:0;padding:0}
+.kt li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;display:flex;justify-content:space-between;gap:12px}
+.kt li:last-child{border-bottom:0}
+.kt b{font-variant-numeric:tabular-nums;color:var(--orange);white-space:nowrap}
+.body .foot{font-size:12px;color:var(--soft);margin:12px 0 0}
+.tw{overflow-x:auto}.tw .bt{min-width:520px}
+@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -141,7 +136,7 @@ h1 span{color:var(--blue)}
   <h1>Duyệt template <span>SMS Brandname</span></h1>
   <div class="meta">
     <span class="pill">Cập nhật: <b>12/12/2026</b></span>
-    <span class="pill" style="background:var(--green-bg);border-color:#bbf7d0;color:var(--green-d)">So với baseline 1/12: <b style="color:var(--green-d)">+25,3 điểm % · Đạt mục tiêu</b></span>
+    <span class="pill" style="background:var(--green-bg);border-color:#bbf7d0;color:var(--green-d)">Đạt mục tiêu tuần</span>
     <span class="pill">Phụ trách: <b>Team Customer Platform</b></span>
   </div>
 
@@ -149,47 +144,44 @@ h1 span{color:var(--blue)}
     <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg></span><h2>Summary</h2><span class="no">01</span></div>
     <div class="body">
       <div class="kpis">
-        <div class="kpi"><div class="k">Tổng template</div><div class="v">213</div><div class="s">4 nhóm nội dung</div></div>
-        <div class="kpi g"><div class="k">Đã đăng ký</div><div class="v">213</div><div class="s">100,0% tổng template</div></div>
-        <div class="kpi p"><div class="k">FTI đã duyệt</div><div class="v">41</div><div class="s">19,2% tổng template</div></div>
-        <div class="kpi b"><div class="k">Infobip đã duyệt</div><div class="v">72</div><div class="s">33,8% tổng template</div></div>
+        <div class="kpi main"><div class="k">Tiến độ duyệt chung</div><div class="v">26,5%</div><div class="s"><span class="up">+25,3 điểm %</span> so với 1/12 · mục tiêu +20</div></div>
+        <div class="kpi"><div class="k">Template</div><div class="v">213</div><div class="s">Đã đăng ký 100%</div></div>
+        <div class="kpi p"><div class="k">FTI đã duyệt</div><div class="v">41 <small>/ 213</small></div><div class="s">19,2%</div></div>
+        <div class="kpi b"><div class="k">Infobip đã duyệt</div><div class="v">72 <small>/ 213</small></div><div class="s">33,8%</div></div>
       </div>
     </div>
   </div>
 
   <div class="card sec">
     <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></span><h2>Tiến độ so với baseline 1/12</h2><span class="no">02</span></div>
-    <div class="body">
-      <div class="cmp">
-        <div class="hero">
-          <div class="k">Tổng lượt duyệt FTI + Infobip</div>
-          <div class="v">1,2% → 26,5%</div>
-          <div class="s"><b class="ok">+25,3 điểm %</b> so với 1/12, mục tiêu +20 điểm % mỗi tuần.<br>5/404 lượt duyệt ngày 1/12 → 113/426 lượt duyệt ngày 12/12.</div>
-          <div class="prog"><i class="b" style="width:26.5%"></i><i class="a" style="width:1.2%"></i><span class="t" style="left:21.2%"></span></div>
-          <div class="lg">Vạch cam: mục tiêu 21,2% (1,2% + 20 điểm %). Lượt duyệt = số template × 2 đối tác.</div>
-        </div>
-        <div>
-          <table class="bt">
-            <tr><th>Đối tác</th><th>1/12</th><th>12/12</th><th>Tăng</th></tr>
-            <tr><td>FTI</td><td>5 · 2,5%</td><td>41 · 19,2%</td><td>+16,7 điểm %</td></tr>
-            <tr><td>Infobip</td><td>0 · 0,0%</td><td>72 · 33,8%</td><td>+33,8 điểm %</td></tr>
-            <tr class="tt"><td>FTI + Infobip</td><td>5 · 1,2%</td><td>113 · 26,5%</td><td class="ok">+25,3 điểm %</td></tr>
-          </table>
-          <p class="lg" style="margin:10px 0 0">Tổng template 202 (1/12) → 213 (12/12), thêm 11 template bổ sung. Đã đăng ký đạt 100% ở cả 2 mốc. Điểm kẹt: FTI nhóm Chứa link 3/63 không đổi; Infobip nhóm Nội dung thường 0/114.</p>
-        </div>
+    <div class="body two">
+      <div>
+        <table class="bt">
+          <tr><th>Đối tác</th><th>1/12</th><th>12/12</th><th>Tăng</th></tr>
+          <tr><td>FTI</td><td>2,5%</td><td>19,2%</td><td>+16,7</td></tr>
+          <tr><td>Infobip</td><td>0,0%</td><td>33,8%</td><td>+33,8</td></tr>
+          <tr class="tt"><td>Chung</td><td>1,2%</td><td>26,5%</td><td class="up">+25,3</td></tr>
+        </table>
+        <p class="foot">Tăng tính bằng điểm %. Tiến độ chung = (FTI + Infobip đã duyệt) / (số template × 2).</p>
+      </div>
+      <div>
+        <p class="blk">CẦN ĐẨY</p>
+        <ul class="kt">
+          <li>FTI – Chứa link<b>3 / 63</b></li>
+          <li>Infobip – Nội dung thường<b>0 / 114</b></li>
+          <li>Template bổ sung (cả 2 bên)<b>0 / 11</b></li>
+        </ul>
       </div>
     </div>
   </div>
 
   <div class="card sec">
-    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10"/></svg></span><h2>Chi tiết theo loại template (12/12)</h2><span class="no">03</span></div>
+    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10"/></svg></span><h2>Chi tiết theo loại template</h2><span class="no">03</span></div>
     <div class="body tw">
       <table class="bt">
-        <tr><th></th><th></th><th></th><th></th><th class="grp f" colspan="2">FTI</th><th class="grp i" colspan="2">Infobip</th></tr>
-        <tr><th>Loại</th><th>Tổng template</th><th>Đã đăng ký</th><th>% đăng ký</th><th>Đã duyệt</th><th>% duyệt</th><th>Đã duyệt</th><th>% duyệt</th></tr>
-        <tr><td>OTP</td><td>25</td><td>25</td><td>100,0%</td><td>22</td><td>88,0%<span class="bar f"><i style="width:88.0%"></i></span></td><td>16</td><td>64,0%<span class="bar i"><i style="width:64.0%"></i></span></td></tr><tr><td>Chứa link</td><td>63</td><td>63</td><td>100,0%</td><td>3</td><td>4,8%<span class="bar f"><i style="width:4.8%"></i></span></td><td>56</td><td>88,9%<span class="bar i"><i style="width:88.9%"></i></span></td></tr><tr><td>Nội dung thường</td><td>114</td><td>114</td><td>100,0%</td><td>16</td><td>14,0%<span class="bar f"><i style="width:14.0%"></i></span></td><td>0</td><td>0,0%<span class="bar i"><i style="width:0.0%"></i></span></td></tr><tr><td>Bổ sung 30/09 → 03/12</td><td>11</td><td>11</td><td>100,0%</td><td>0</td><td>0,0%<span class="bar f"><i style="width:0.0%"></i></span></td><td>0</td><td>0,0%<span class="bar i"><i style="width:0.0%"></i></span></td></tr><tr class="tt"><td>Tổng</td><td>213</td><td>213</td><td>100,0%</td><td>41</td><td>19,2%<span class="bar f"><i style="width:19.2%"></i></span></td><td>72</td><td>33,8%<span class="bar i"><i style="width:33.8%"></i></span></td></tr>
+        <tr><th>Loại</th><th>Template</th><th>FTI đã duyệt</th><th>Infobip đã duyệt</th></tr>
+        <tr><td>OTP</td><td>25</td><td>22 <span class="pc">88,0%</span></td><td>16 <span class="pc">64,0%</span></td></tr><tr><td>Chứa link</td><td>63</td><td>3 <span class="pc">4,8%</span></td><td>56 <span class="pc">88,9%</span></td></tr><tr><td>Nội dung thường</td><td>114</td><td>16 <span class="pc">14,0%</span></td><td>0 <span class="pc">0,0%</span></td></tr><tr><td>Bổ sung 30/09 → 03/12</td><td>11</td><td>0 <span class="pc">0,0%</span></td><td>0 <span class="pc">0,0%</span></td></tr><tr class="tt"><td>Tổng</td><td>213</td><td>41 <span class="pc">19,2%</span></td><td>72 <span class="pc">33,8%</span></td></tr>
       </table>
-      <p class="src" style="font-size:12px;color:var(--soft);margin-top:10px">Số liệu ngày 12/12/2026. % duyệt tính trên tổng template của từng loại.</p>
     </div>
   </div>
 </div>
