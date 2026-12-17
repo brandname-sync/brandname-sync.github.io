@@ -4,233 +4,96 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project Status – Đồng bộ Voice Brandname LONGCHAU</title>
-<meta name="description" content="Tiến độ đồng bộ voice brandname LONGCHAU cho tổng đài Long Châu qua MPT và FTI: tình hình, việc cần hỗ trợ, timeline và roadmap theo đối tác. Team Customer Platform – FRT.">
+<meta name="description" content="Timeline dự kiến và công việc của BU, MPT và FTI khi chuyển đổi Voice Brandname LONGCHAU.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d5bf0'/%3E%3Cpath d='M22 15h7l3.5 8.5-4.2 2.6a19 19 0 0 0 8.6 8.6l2.6-4.2L48 34v7a3.5 3.5 0 0 1-3.5 3.5A27.5 27.5 0 0 1 18.5 18.5 3.5 3.5 0 0 1 22 15' fill='none' stroke='%23fff' stroke-width='3.6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brandname-sync.github.io/">
 <meta property="og:title" content="Đồng bộ Voice Brandname LONGCHAU – Project Status">
-<meta property="og:description" content="Tiến độ đồng bộ voice brandname LONGCHAU cho tổng đài Long Châu qua MPT và FTI: tình hình, việc cần hỗ trợ, timeline và roadmap theo đối tác. Team Customer Platform – FRT.">
+<meta property="og:description" content="Timeline dự kiến và công việc của BU, MPT và FTI khi chuyển đổi Voice Brandname LONGCHAU.">
 <meta property="og:image" content="https://brandname-sync.github.io/og-preview.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0b1f4d;--muted:#4b5876;--soft:#6b7896;--line:#e3e9f3;--blue:#1d5bf0;--blue-d:#1440b8;--blue-bg:#eaf1ff;--green:#16a34a;--green-d:#15803d;--green-bg:#eaf8ef;--orange:#ea6c0a;--orange-bg:#fff3e6;--purple:#7c3aed;--purple-bg:#f3edff;--grey:#c3cbdb;--grey-bg:#f1f4f9}
-*{box-sizing:border-box}
-body{margin:0;color:var(--ink);font-family:"Be Vietnam Pro","Segoe UI",Inter,system-ui,sans-serif;line-height:1.5;background:#f5f8fd;background-image:radial-gradient(1200px 600px at 100% 0%,#dfe9ff 0%,rgba(223,233,255,0) 70%)}
-.wrap{max-width:1180px;margin:0 auto;padding:40px 28px 64px}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--blue)}
-h1{font-size:40px;line-height:1.15;margin:6px 0 16px;font-weight:800;letter-spacing:-.02em}
-h1 span{color:var(--blue)}
-.meta{display:flex;gap:10px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;border-radius:999px;padding:4px 12px;background:#fff;border:1px solid var(--line);color:var(--muted)}
-.pill b{color:var(--ink)}
-.pill.warn{background:var(--orange-bg);border-color:#fed7aa;color:var(--orange)}
-.pill.warn i{width:8px;height:8px;border-radius:50%;background:var(--orange)}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(16,40,100,.04)}
-.sec{margin-top:26px}
-.sec-h{display:flex;align-items:center;gap:12px;padding:16px 22px;background:var(--blue-bg)}
-.ic{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 1px 3px rgba(16,40,100,.08)}
-.ic svg{width:21px;height:21px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.sec-h h2{font-size:20px;margin:0;font-weight:700}
-.sec-h .no{font-size:12px;font-weight:700;color:var(--blue);margin-left:auto;letter-spacing:.04em}
-.body{padding:18px 22px 20px}
-.body p{margin:0 0 6px;font-size:15px;color:var(--muted)}
-.body p b{color:var(--ink)}
-.outcome{background:var(--green-bg);padding:14px 22px 16px}
-.outcome .k{font-size:12px;font-weight:700;color:var(--green-d)}
-.outcome .v{font-size:20px;font-weight:800;color:var(--green-d);margin:2px 0 2px}
-.outcome p{margin:0;font-size:14px;color:var(--muted)}
-.chip{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 8px}
-.c-done{background:var(--green-bg);color:var(--green-d)}
-.c-wait{background:var(--orange-bg);color:var(--orange)}
-.c-plan{background:var(--grey-bg);color:#5b6680}
-.c-blue{background:var(--blue-bg);color:var(--blue)}
-.switch{display:inline-flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;margin:0 0 20px;box-shadow:0 1px 2px rgba(16,40,100,.04)}
-.switch a{padding:7px 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
-.switch a:hover{background:var(--blue-bg);color:var(--blue)}
-.switch a.on{background:var(--blue);color:#fff}
-/* support */
-.asks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.ask{border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:14px 16px}
-.ask .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
-.ask .who b{font-size:16px}
-.ask .t{font-size:15.5px;font-weight:600;margin:0 0 4px;color:var(--ink)}
-.ask .n{font-size:13px;color:var(--soft);margin:0}
-/* timeline */
-.tl{display:grid;grid-template-columns:repeat(4,minmax(190px,1fr));min-width:800px;padding:6px 0 4px}
-.tlw{overflow-x:auto}
-.st{position:relative;padding-right:10px}
-.st .row{display:flex;align-items:center;gap:8px}
-.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;flex:none;border:2px solid var(--grey);color:var(--soft);background:#fff;position:relative;z-index:1}
-.st.done .num{background:var(--blue);border-color:var(--blue);color:#fff}
-.st.now .num{background:#fff;border-color:var(--orange);color:var(--orange);box-shadow:0 0 0 5px #ffe6cc}
-.st .ln{flex:1;height:2px;background:var(--grey)}
-.st.done .ln{background:var(--blue)}
-.st:last-child .ln{display:none}
-.st .d{font-size:20px;font-weight:800;color:var(--blue);margin:10px 0 4px;white-space:nowrap}
-.st.plan .d{color:var(--soft)}
-.st.now .d{color:var(--orange)}
-.today{font-size:11.5px;font-weight:700;color:var(--orange);background:var(--orange-bg);border:1px solid #fed7aa;border-radius:999px;padding:2px 9px;vertical-align:4px;margin-left:4px}
-.st .lb{font-size:16px;font-weight:700;margin-top:8px;line-height:1.35}
-.st .ds{font-size:13.5px;color:var(--muted);margin-top:3px;padding-right:14px}
-.phases{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:18px;min-width:800px;padding-right:22px}
-.arrow{position:relative;height:40px;display:flex;align-items:center;gap:10px;padding:0 26px 0 12px;background:linear-gradient(90deg,#eef3ff,#dfe8ff);border:1.5px solid #9db7f5;border-right:0;border-radius:10px 0 0 10px;font-weight:700;font-size:14px}
-.arrow:after{content:"";position:absolute;right:-20px;top:-1.5px;border-left:20px solid #dfe8ff;border-top:20px solid transparent;border-bottom:20px solid transparent;filter:drop-shadow(1.5px 0 0 #9db7f5)}
-.arrow .tag{white-space:nowrap;background:var(--blue);color:#fff;font-size:11px;letter-spacing:.06em;padding:3px 10px;border-radius:999px}
-.arrow.g2{background:linear-gradient(90deg,#f4f6fa,#e9edf4);border-color:#c9d1df}
-.arrow.g2:after{border-left-color:#e9edf4;filter:drop-shadow(1.5px 0 0 #c9d1df)}
-.arrow.g2 .tag{background:#7b879e}
-.note{margin:22px auto 0;display:table;font-size:12.5px;color:var(--muted);border:1px solid #c9d4ea;border-radius:999px;padding:5px 14px;background:#fff}
-.note b{color:var(--ink)}
-/* roadmap by partner */
-.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:14px}
-.col{display:flex;flex-direction:column}
-.col .sec-h h2{font-size:19px}
-.col.mpt .sec-h{background:var(--blue-bg)}
-.col.fti .sec-h{background:var(--purple-bg)}.col.fti .ic svg{stroke:var(--purple)}
-.col.bu .sec-h{background:var(--green-bg)}.col.bu .ic svg{stroke:var(--green)}
-.col .body{flex:1}
-.it{padding:12px 0;border-top:1px solid var(--line)}
-.it:first-child{border-top:0;padding-top:2px}
-.it h3{font-size:16px;margin:6px 0 3px;font-weight:700}
-.it p{font-size:14px;margin:0;color:var(--muted)}
-.mt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 4px;font-variant-numeric:tabular-nums}
-.mt th{font-size:11.5px;font-weight:600;color:var(--soft);text-align:right;padding:4px 6px;border-bottom:1px solid var(--line)}
-.mt td{text-align:right;padding:5px 6px;border-bottom:1px solid var(--line);color:var(--ink)}
-.mt th:first-child,.mt td:first-child{text-align:left;padding-left:0;white-space:nowrap}
-.mt tr.tt td{border-bottom:0;font-weight:700;color:var(--muted)}
-.it .src{font-size:12px;color:var(--soft)}
-.blk-title{font-size:13px;font-weight:700;color:var(--soft);letter-spacing:.04em;margin:0 0 4px}
-@media(max-width:640px){.tl,.phases{min-width:0}.tl{grid-template-columns:1fr;gap:18px}.st .ln{display:none}.phases{grid-template-columns:1fr;gap:10px}}
-@media(max-width:860px){h1{font-size:30px}.asks,.cols{grid-template-columns:1fr}}
-#timeline-mpt{scroll-margin-top:16px}
-#timeline-mpt .sec-h{flex-wrap:wrap;justify-content:space-between}
-.plan-list{list-style:none;padding:0;margin:14px 0}
-.plan-list li{display:grid;grid-template-columns:175px 1fr 176px;gap:18px;padding:14px 12px;border-top:1px solid var(--line);font-size:14px}
-.plan-list b{color:var(--blue-d);font-variant-numeric:tabular-nums}
-.plan-list small{font-size:13px;color:var(--muted)}
-.plan-list .launch{background:var(--blue-bg);border-radius:10px;color:var(--blue-d)}
-.archive summary{cursor:pointer;color:var(--blue-d);font-weight:700;padding:16px 0}
-@media(max-width:760px){.plan-list li{grid-template-columns:1fr;gap:4px;padding:14px 6px}.wrap{padding:24px 12px}.plan-list .launch{padding:14px 10px}}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#102854;font:16px/1.42 Arial,sans-serif}header,footer,.ph{display:flex;align-items:center;justify-content:space-between}header{background:#eaf1ff;padding:15px 24px;font-weight:bold;font-size:22px}small{font-size:14px;color:#49628e}main{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0 18px}article{padding:0 22px;--c:#657799;--b:#eff3f9;--f:#4a5f82}article:first-child{--c:#205af3;--b:#e7f7ee;--f:#11753e}article:nth-child(2){--c:#c05a04;--b:#fff2e4;--f:#a64c00}i{display:flex;align-items:center;position:relative;color:var(--c);font-style:normal;font-weight:bold}i b{width:32px;height:32px;text-align:center;line-height:28px;border:2px solid;border-radius:50%}article:first-child i b{background:#205af3;color:#fff;border-color:#205af3}article:not(:last-child) i:after{position:absolute;left:41px;right:-36px;content:'';height:2px;background:#c7d2e7}article:first-child i:after{background:#205af3}h2{margin:12px 0 7px;color:var(--c);font-size:21px}span{display:inline-block;font-weight:bold;background:var(--b);color:var(--f);padding:3px 9px;font-size:14px;border-radius:4px}h3{font-size:18px;margin:12px 0 5px}p{margin:0;color:#435574}.ph{gap:8px;margin:0 20px}.ph div{flex:1;background:#e6eeff;padding:9px 16px;font-weight:bold;color:#214994}.ph div+div{background:#edf1f7;color:#475c7c}section{margin:15px 22px;display:grid;gap:6px;font-size:15px}section b{display:inline-block;width:118px}footer{font-size:13px;background:#f5f7fa;color:#536580;padding:9px 22px}
 </style>
-</head>
-<body>
-<div class="wrap">
-  <div class="eyebrow">VOICE BRANDNAME · PROJECT STATUS</div>
-  <h1>Đồng bộ Voice Brandname <span>LONGCHAU</span></h1>
-  <section class="card sec" id="timeline-mpt">
-    <div class="sec-h"><h2>Timeline dự kiến · MPT</h2><span class="pill">267 đầu số mới</span></div>
-    <div class="body">
-      <p><b>Go-live dự kiến ngày 15/01/2027.</b> Tiến độ theo đề xuất của MPT, phụ thuộc thời điểm nhận đủ hồ sơ và kết quả phê duyệt của từng nhà mạng.</p>
-      <ol class="plan-list">
-        <li><b>15–16/12/2026</b><span>Chuẩn bị và gửi FRT hồ sơ đăng ký mới, công văn Whitelist và hồ sơ hủy 50 đầu số.</span><small>MPT</small></li>
-        <li><b>17–18/12/2026</b><span>Xác nhận danh sách hủy, trình ký và gửi lại hồ sơ cho MPT chậm nhất ngày 18/12.</span><small>FRT</small></li>
-        <li><b>21–23/12/2026</b><span>Hoàn tất hủy 50 đầu số trước 24/12 để ngừng tính phí từ tháng 01/2027.</span><small>MPT, nhà mạng</small></li>
-        <li><b>21–30/12/2026</b><span>Đăng ký 267 đầu số mới, Voice Brandname và Whitelist. Phối hợp xác thực thuê bao theo từng nhà mạng.</span><small>MPT, FRT, nhà mạng</small></li>
-        <li><b>04–08/01/2027</b><span>Cấu hình, phân bổ đầu số, tách account ECOM VAC và ECOM LAB, thực hiện UAT theo nhóm nghiệp vụ.</span><small>MPT, FRT</small></li>
-        <li><b>11–14/01/2027</b><span>Xử lý lỗi, chốt danh sách đủ điều kiện Go-live và danh sách tiếp tục dùng số cũ.</span><small>MPT, FRT</small></li>
-        <li class="launch"><b>15/01/2027</b><span><strong>Go-live dự kiến</strong> · Chuyển sang LONGCHAU cho các nhóm đủ điều kiện.</span><small>MPT, FRT</small></li>
-        <li><b>15/01–14/02/2027</b><span>Vận hành song song đầu số cũ và mới. Kiểm tra kết nối, chất lượng thoại và tên hiển thị trên từng nhà mạng.</span><small>MPT, FRT</small></li>
-        <li><b>15–23/02/2027</b><span>Nghiệm thu và hủy các số cũ đã được thay thế theo danh sách FRT duyệt trước 24/02 để ngừng tính phí từ tháng 03/2027.</span><small>FRT, MPT, nhà mạng</small></li>
-      </ol>
-      <p><b>Whitelist Viettel</b> · 28 số đang được đề xuất. Nếu chưa được duyệt kịp, MPT sẽ kiểm tra khả năng dùng như thuê bao thường. Nhóm chưa đủ điều kiện tiếp tục dùng số cũ và chuyển đổi bổ sung sau.</p>
-    </div>
-  </section>
-  <details class="archive sec">
-  <summary>Xem kế hoạch MPT và FTI ngày 27/11/2026 (bản cũ)</summary>
-  <div class="meta">
-    <span class="pill">Cập nhật: <b>27/11/2026</b></span>
-    <span class="pill warn"><i></i>Chờ BU chốt số lượng</span>
-    <span class="pill">Phụ trách: <b>Team Customer Platform</b></span>
-  </div>
+</head><body><header id="timeline-mpt">Timeline dự kiến · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 17.12.2026</small></header>
+<main>
+<article><i><b>1</b></i><h2>11/12/2026</h2><span>Đã chốt</span><h3>BU xác nhận nhu cầu</h3><p>BU chốt 267 số MPT, 72 số FTI, người xác thực và nhu cầu thanh lý 50 số tại MPT.</p></article>
+<article><i><b>2</b></i><h2>15–18/12/2026</h2><span>Cần xác nhận</span><h3>MPT và FRT bàn giao hồ sơ</h3><p>MPT dự kiến gửi hồ sơ ngày 15–16/12. FRT xác nhận danh sách hủy, ký và gửi lại chậm nhất ngày 18/12.</p></article>
+<article><i><b>3</b></i><h2>21/12/2026 – 14/01/2027</h2><span>Dự kiến</span><h3>Đăng ký và kiểm thử</h3><p>21–30/12 · Đăng ký, xác thực thuê bao và nộp Whitelist.<br>04–14/01 · Tách account, UAT và chốt nhóm đủ điều kiện.</p></article>
+<article><i><b>4</b></i><h2>15/01/2027</h2><span>Dự kiến</span><h3>MPT chuyển sang LONGCHAU</h3><p>Chỉ chuyển nhóm đủ điều kiện. Chạy song song đến 14/02. Từ 15–23/02, nghiệm thu và hủy số cũ đã thay thế.</p></article>
+</main><div class=ph><div>Giai đoạn 1 &nbsp; · &nbsp; Chốt nhu cầu và hoàn thiện hồ sơ</div><div>Giai đoạn 2 &nbsp; · &nbsp; Triển khai và nghiệm thu tại MPT</div></div>
+<section><p><b>MPT · 21–23/12</b> Dự kiến hủy 50 số trước 24/12 để ngừng tính phí từ tháng 01/2027.</p><p><b>FTI · 16/12</b> FTI đã yêu cầu bổ sung hồ sơ xác thực cho 72 số. Chưa có xác nhận lịch Go-live từ FTI.</p></section>
+<footer>Trạng thái theo thông tin đến 16/12/2026 và kế hoạch MPT đề xuất.<strong>01 &nbsp; / &nbsp; TIMELINE</strong></footer>
 
-  <!-- 1. Summary -->
-  <div class="card sec">
-    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg></span><h2>Summary</h2><span class="no">01</span></div>
-    <div class="body">
-      <p><b>Tình hình:</b> MPT và FTI đã đề xuất số lượng đầu số khi tách account ECOM Vaccine (27/11). MPT xác nhận BACSI LC247 chưa tạo cụm outbound, chưa phát sinh cước nên remove theo chỉ đạo của BU. Bước tiếp theo: BU chốt số lượng để đối tác lập hồ sơ đổi brandname.</p>
-    </div>
-    <div class="outcome">
-      <div class="k">Mục tiêu</div>
-      <div class="v">Một brandname LONGCHAU</div>
-      <p>Toàn bộ cuộc gọi outbound của Long Châu qua MPT và FTI hiển thị một brandname thống nhất là LONGCHAU.</p>
-    </div>
-  </div>
-
-  <!-- 2. Support Needed -->
-  <div class="card sec">
-    <div class="sec-h" style="background:var(--orange-bg)"><span class="ic"><svg viewBox="0 0 24 24" style="stroke:var(--orange)"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span><h2>Pending Actions</h2><span class="no" style="color:var(--orange)">02</span></div>
-    <div class="body">
-      <div class="asks">
-        <div class="ask">
-          <div class="who"><b>BU</b><span class="chip c-wait">Cần chốt</span></div>
-          <p class="t">Chốt số lượng đầu số cho ECOM VAC và ECOM LAB theo đề xuất của MPT và FTI.</p>
-          <p class="n">MPT: ECOM VAC 126 số, ECOM LAB 9 số. FTI: ECOM VAC 16 số, ECOM LAB 11 số. Đây là điều kiện để đối tác lập hồ sơ đổi brandname.</p>
-        </div>
-        <div class="ask">
-          <div class="who"><b>FRT</b><span class="chip c-wait">Cần ký</span></div>
-          <p class="t">Ký phụ lục bổ sung 1 số cố định làm số đại diện cho ECOM LAB (FTI).</p>
-          <p class="n">FTI 27/11: không phát sinh phí khởi tạo. ECOM VAC giữ số đại diện hiện tại 02873025678.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 3. Timeline -->
-  <div class="card sec">
-    <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><h2>Timeline</h2><span class="no">03</span></div>
-    <div class="body">
-      <div class="tlw">
-        <div class="tl">
-          <div class="st done"><div class="row"><span class="num">1</span><span class="ln"></span></div><div class="d">26/11</div><span class="chip c-done">Done</span><div class="lb">Chọn phương án</div><div class="ds">BU chọn tách account trên bộ đầu số hiện có.</div></div>
-          <div class="st now"><div class="row"><span class="num">2</span><span class="ln"></span></div><div class="d">27/11 </div><span class="chip c-wait">In progress</span><div class="lb">Chốt số lượng đầu số</div><div class="ds">MPT và FTI đã đề xuất 27/11. Bước này xong khi BU chốt số lượng (ngày N).</div></div>
-          <div class="st plan"><div class="row"><span class="num">3</span><span class="ln"></span></div><div class="d">Từ ngày N</div><span class="chip c-plan">Planned</span><div class="lb">Lập hồ sơ, trình ký</div><div class="ds">N là ngày BU chốt số lượng. MPT, FTI lập hồ sơ; BU nhận và trình ký. Đối tác chưa báo thời gian.</div></div>
-          <div class="st plan"><div class="row"><span class="num">4</span><span class="ln"></span></div><div class="d">+5–10 ngày làm việc</div><span class="chip c-plan">Planned</span><div class="lb">Nhà mạng duyệt, go-live</div><div class="ds">Theo MPT: Vinaphone khoảng 5 ngày làm việc; Viettel, Mobifone khoảng 7–10 ngày làm việc. Theo FTI: 1–2 tuần kể từ khi nhận đủ hồ sơ. Sau đó cuộc gọi outbound hiển thị LONGCHAU.</div></div>
-        </div>
-        <div class="phases">
-          <div class="arrow"><span class="tag">GIAI ĐOẠN 1</span>Chuẩn bị account</div>
-          <div class="arrow g2"><span class="tag">GIAI ĐOẠN 2</span>Đổi brandname</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- 4. Roadmap theo đối tác -->
-  <div class="sec">
-    <div class="eyebrow" style="margin-left:2px">04 · ROADMAP THEO ĐỐI TÁC</div>
-    <div class="cols">
-      <div class="card col mpt">
-        <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><h2>MPT</h2></div>
-        <div class="body">
-          <div class="it"><span class="chip c-done">Done · 27/11</span><h3>Đề xuất số lượng đầu số</h3><table class="mt"><tr><th></th><th>Cố định</th><th>Vina</th><th>Viettel</th><th>Mobi</th><th>Tổng</th></tr><tr><td>ECOM VAC</td><td>4</td><td>12</td><td>87</td><td>23</td><td><b>126</b></td></tr><tr><td>ECOM LAB</td><td>2</td><td>2</td><td>3</td><td>2</td><td><b>9</b></td></tr><tr class="tt"><td>Tổng</td><td>6</td><td>14</td><td>90</td><td>25</td><td><b>135</b></td></tr></table><p class="src">Mail anh Điệp 27/11.</p></div>
-          <div class="it"><span class="chip c-done">Done · 27/11</span><h3>Kiểm tra BACSI LC247</h3><p>Chưa tạo cụm outbound, chưa phát sinh cước; remove theo BU.</p></div>
-          <div class="it"><span class="chip c-plan">Planned</span><h3>Lập hồ sơ, nộp nhà mạng</h3><p>Sau khi BU chốt số lượng.</p></div>
-        </div>
-        <div class="outcome"><div class="k">Expected outcome</div><div class="v">3 brandname → LONGCHAU</div><p>Từ LONGCHAU247, NTLONGCHAU, TCLONGCHAU</p></div>
-      </div>
-      <div class="card col fti">
-        <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><h2>FTI</h2></div>
-        <div class="body">
-          <div class="it"><span class="chip c-done">Done · 27/11</span><h3>Đề xuất số lượng đầu số</h3><table class="mt"><tr><th></th><th>Cố định</th><th>Vina</th><th>Viettel</th><th>Mobi</th><th>Tổng</th></tr><tr><td>ECOM VAC</td><td>1</td><td>3</td><td>9</td><td>3</td><td><b>16</b></td></tr><tr><td>ECOM LAB</td><td>1</td><td>2</td><td>6</td><td>2</td><td><b>11</b></td></tr><tr class="tt"><td>Tổng</td><td>2</td><td>5</td><td>15</td><td>5</td><td><b>27</b></td></tr></table><p class="src">Mail anh Huy 27/11 16:15. Cố định có thêm 1 số mới làm số đại diện ECOM LAB.</p></div>
-          <div class="it"><span class="chip c-done">Done · 27/11</span><h3>Số đại diện, tách chi phí</h3><p>ECOM VAC giữ 02873025678; ECOM LAB thêm 1 số cố định. FTI hỗ trợ tách chi phí hằng tháng cho từng cụm.</p></div>
-          <div class="it"><span class="chip c-plan">Planned</span><h3>Lập hồ sơ, nộp nhà mạng</h3><p>Sau khi BU chốt số lượng.</p></div>
-        </div>
-        <div class="outcome"><div class="k">Expected outcome</div><div class="v">3 brandname → LONGCHAU</div><p>Từ LongChau247, NT LONGCHAU, TC LONGCHAU</p></div>
-      </div>
-      <div class="card col bu">
-        <div class="sec-h"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></span><h2>BU</h2></div>
-        <div class="body">
-          <div class="it"><span class="chip c-done">Done · 26/11</span><h3>Chọn phương án</h3><p>Tách trên bộ đầu số hiện có.</p></div>
-          <div class="it"><span class="chip c-wait">Cần chốt</span><h3>Chốt số lượng đầu số</h3><p>ECOM VAC, ECOM LAB, theo đề xuất của MPT và FTI.</p></div>
-          <div class="it"><span class="chip c-plan">Planned</span><h3>Trình ký hồ sơ</h3><p>Nhận hồ sơ từ MPT, FTI và trình ký.</p></div>
-        </div>
-        <div class="outcome"><div class="k">Expected outcome</div><div class="v">Kích hoạt hồ sơ</div><p>Đối tác nộp nhà mạng và đổi brandname.</p></div>
-      </div>
-    </div>
-  </div>
-  </details>
+<style>
+#tasks{font:15px/1.38 Arial,sans-serif;padding:20px 22px;color:#172e54;background:#fff}
+#tasks nav,.head{display:flex;align-items:center;gap:12px}
+#tasks nav{margin-bottom:14px}#tasks h2{margin:0;color:#102854;font-size:22px}#tasks nav label{margin-left:auto;color:#52647d}
+#tasks select{border:1px solid #c7d4e9;background:white;border-radius:5px;padding:6px 10px;color:#173970;font:inherit}
+.block{margin-bottom:20px;border:1px solid #d6e0ef;border-radius:8px;overflow:hidden}
+.head{background:#eaf1ff;border-left:5px solid #2259dc;padding:11px 14px}
+.head b{font-size:18px}.head strong{margin-left:auto;font-size:14px;color:#3a557e}
+.head i{font-style:normal;color:#435574;font-size:14px}
+#tasks table{width:100%;border-collapse:collapse;table-layout:fixed}
+#tasks th,#tasks td{padding:9px 11px;text-align:left;border-top:1px solid #dfe6f1}
+#tasks th{color:#485e7d;font-size:13px;background:#f6f8fc}
+#tasks td:first-child,#tasks th:first-child{text-align:center;color:#637596}
+#tasks td:nth-child(2){font-weight:bold}#tasks td:nth-child(3),#tasks td:last-child{color:#39516d}
+#tasks td:nth-child(4){font-variant-numeric:tabular-nums}
+#tasks tr:hover td{background:#f5f9ff}#tasks span{font-size:13px;padding:4px 9px;border-radius:5px}
+.ok{color:#13713c;background:#e4f6eb}.wait{color:#924b09;background:#fff2df}.plan{color:#475c79;background:#edf1f7}.doing{color:#174eba;background:#e6efff}
+#tasks .note{padding:9px 12px;border-top:1px solid #dfe6f1;background:#f7faff;color:#485e7d;font-size:14px}
+#tasks .source{font-size:13px;color:#556980}
+html{background:#f3f6fc}body{max-width:1360px;margin:22px auto;border-radius:14px;overflow-wrap:anywhere}header{border-radius:14px 14px 0 0}#tasks td{line-height:1.42}#tasks td span{white-space:nowrap}#tasks select{cursor:pointer}#tasks select:focus-visible{outline:3px solid #89aaff}
+@media(max-width:1150px){body{margin:0}article{padding:0 14px}article:not(:last-child) i:after{right:-19px}#tasks td,#tasks th{padding:9px 6px}#tasks table{font-size:14px}#tasks td span{font-size:12px}}
+@media(max-width:970px){main{grid-template-columns:1fr 1fr;row-gap:20px}article:nth-child(2) i:after{display:none}#tasks{padding:14px}#tasks table,#tasks tbody,#tasks tr{display:block;width:100%}#tasks colgroup,#tasks thead{display:none}#tasks tr{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 9px;padding:13px;border-top:1px solid #dee7f3}#tasks td{padding:0;border:0}#tasks td:first-child{grid-area:1/1}#tasks td:nth-child(2){grid-area:1/2}#tasks td:nth-child(5){grid-area:1/3}#tasks td:nth-child(3){grid-area:2/1/3/4}#tasks td:nth-child(3):before{content:"PIC · ";font-weight:bold}#tasks td:nth-child(4){grid-area:3/1/4/4}#tasks td:nth-child(4):before{content:"ETA / Ngày xong · ";font-weight:bold}#tasks td:last-child{grid-area:4/1/5/4}header{flex-wrap:wrap;gap:5px}header small{white-space:nowrap}}
+@media(max-width:650px){header{font-size:19px;padding:15px}main{display:block;padding:16px}article{padding:0 0 20px 42px;position:relative}article:last-child{padding-bottom:0}article i{position:absolute;left:0;top:0;height:100%;align-items:start}article:not(:last-child) i:after{display:block;top:36px;bottom:5px;left:15px;height:auto;width:2px}h2{margin:0 0 5px;font-size:19px}h3{margin:7px 0 4px;font-size:16px}p{font-size:14px}.ph{display:grid;margin:0 14px;font-size:14px}section{margin:14px}section b{display:block}footer strong{display:none}.head{flex-wrap:wrap;gap:4px;padding:10px}.head i{order:3;width:100%}#tasks nav{gap:5px}#tasks nav label{font-size:13px}#tasks select{font-size:13px;padding:6px}#tasks h2{font-size:18px}#tasks .note{font-size:13px}#tasks td:nth-child(2){grid-area:1/2/2/4}#tasks td:nth-child(5){grid-area:2/3}#tasks td:nth-child(3){grid-area:2/1/3/3}}
+</style>
+<div id="tasks">
+<nav><h2>Task list</h2><label for="status">Trạng thái</label><select id="status"><option>Tất cả</option><option>Cần xác nhận</option><option>Đang xử lý</option><option>Dự kiến</option><option>Đã xong</option></select></nav>
+<div id="blocks"></div>
+<p class="source">“Cần xác nhận” chỉ những việc chưa có xác nhận hoàn tất trong thông tin cập nhật đến 16/12/2026.</p>
 </div>
-</body>
-</html>
+<script>
+const groups=[
+['BU','Xác nhận nhu cầu và phối hợp với CP','6 việc',[
+['Hồ sơ đăng ký MPT','BU phối hợp CP','Chưa chốt',1,'Kiểm tra với CP các giấy tờ pháp lý, thông tin người ký và người xác thực còn thiếu.'],
+['Hồ sơ xác thực FTI','BU phối hợp CP','Chưa chốt',1,'Xác nhận đã chuyển đủ thông tin người xác thực theo yêu cầu của FTI ngày 16/12.'],
+['Xác thực thuê bao mới','Đại diện FRT','Theo lịch nhà mạng',2,'Phối hợp xác thực trên cả ba nhà mạng. MPT dự kiến 21–30/12, FTI chưa chốt lịch.'],
+['Chốt số lượng đầu số','BU Ecom','11/12/2026',0,'Đã chốt 267 số tại MPT và 72 số tại FTI.'],
+['Chỉ định người xác thực','BU Ecom','11/12/2026',0,'Đại diện FRT xác thực các đầu số mới của Ecom.'],
+['Xác nhận nhu cầu thanh lý','BU Ecom','11/12/2026',0,'50 số tại MPT gồm 24 ECOM VAC, 1 ECOM NT và 25 BACSI LC247.']
+],'Hai việc bổ sung hồ sơ là đề xuất phối hợp giữa BU và CP. FRT cần chốt đầu mối duyệt chi phí, trình ký và xác nhận đối soát riêng VAC/LAB.'],
+['MPT','267 đầu số mới · Kế hoạch phối hợp dự kiến','9 mốc',[
+['Gửi hồ sơ trình ký','MPT','15–16/12/2026',1,'Xác nhận ngày gửi FRT bộ đăng ký mới, công văn Whitelist và hồ sơ hủy 50 số.'],
+['Ký và gửi lại hồ sơ','FRT','17–18/12/2026',1,'Xác nhận danh sách hủy, ký và gửi lại MPT. MPT đề xuất nhận đủ hồ sơ chậm nhất 18/12.'],
+['Hủy 50 số đợt 1','MPT, nhà mạng','21–23/12/2026',2,'Xác nhận ngày hủy từng số. Hoàn tất trước 24/12 để ngừng tính phí từ tháng 01/2027.'],
+['Đăng ký và xác thực','MPT, FRT, nhà mạng','21–30/12/2026',2,'Nộp hồ sơ 267 số, Voice Brandname và đề nghị Whitelist 28 số Viettel. Xác thực theo từng nhà mạng.'],
+['Cấu hình và UAT','MPT, FRT','04–08/01/2027',2,'Phân bổ số, tách account ECOM VAC và ECOM LAB, kiểm thử theo từng nhóm nghiệp vụ.'],
+['Chốt danh sách chuyển đổi','MPT, FRT','11–14/01/2027',2,'Rà soát lỗi, xác nhận nhóm đủ điều kiện và nhóm tiếp tục dùng số cũ.'],
+['Go-live LONGCHAU','MPT, FRT','15/01/2027',2,'Chuyển các nhóm đủ điều kiện. Thống nhất lịch bổ sung cho nhóm còn chờ duyệt.'],
+['Vận hành song song','MPT, FRT','15/01–14/02/2027',2,'Kiểm tra kết nối, chất lượng thoại và tên hiển thị trên từng nhà mạng.'],
+['Nghiệm thu và hủy đợt 2','FRT, MPT, nhà mạng','15–23/02/2027',2,'FRT duyệt và ký hủy số cũ đã thay thế. Hoàn tất trước 24/02 để ngừng tính phí từ tháng 03/2027.']
+],'MPT đề xuất đối soát riêng VAC và LAB từ kỳ 01/2027, tùy thời điểm cấu hình và kích hoạt thực tế.'],
+['FTI','72 đầu số mới · Chưa chốt lịch Go-live','7 việc',[
+['Xử lý công văn đăng ký mới','FTI','Chưa chốt',3,'FTI đang xử lý lại công văn cho 72 số và chờ nhà mạng phản hồi.'],
+['Gửi báo giá và hồ sơ đăng ký','FTI','Chưa chốt',1,'FTI sẽ tổng hợp kết quả từ nhà mạng và gửi kèm báo giá. Cần xác nhận hạn nộp hồ sơ.'],
+['Gửi phụ lục ECOM LAB','FTI','Chưa chốt',1,'Gửi dự thảo phụ lục bổ sung số cố định đại diện cho ECOM LAB.'],
+['Tách account VAC và LAB','FTI','Chưa chốt',1,'Xác nhận lịch tách, downtime và kỳ bắt đầu đối soát riêng định phí, biến phí.'],
+['Xác nhận lịch Go-live','FTI','Chưa chốt',1,'FRT đề xuất khoảng 15/01/2027. FTI chưa xác nhận mốc này.'],
+['Gửi yêu cầu hồ sơ xác thực','FTI','16/12/2026',0,'FTI đã gửi danh mục thông tin cần bổ sung cho người xác thực.'],
+['Xác nhận hỗ trợ đối soát riêng','FTI','27/11/2026',0,'FTI xác nhận hỗ trợ tách chi phí hằng tháng theo từng account VAC và LAB.']
+],'']]
+const names=['Đã xong','Cần xác nhận','Dự kiến','Đang xử lý'],styles=['ok','wait','plan','doing']
+const filter=document.getElementById('status')
+function draw(){
+document.getElementById('blocks').innerHTML=groups.map(([name,desc,count,rows,note])=>{
+let out=rows.map(([task,pic,date,s,remark],i)=>filter.selectedIndex&&names[s]!==filter.value?'':'<tr><td>'+String(i+1).padStart(2,'0')+'</td><td>'+task+'</td><td>'+pic+'</td><td>'+date+'</td><td><span class="'+styles[s]+'">'+names[s]+'</span></td><td>'+remark+'</td></tr>').join('')
+if(!out)return ''
+return '<div class="block" id="'+name+'"><div class="head"><b>'+name+'</b><i>'+desc+'</i><strong>'+(filter.selectedIndex?out.split('<tr>').length-1+' / ':'')+count+'</strong></div><table><colgroup><col width="5%"><col width="21%"><col width="14%"><col width="13%"><col width="12%"><col width="35%"></colgroup><thead><tr><th>STT</th><th>Hạng mục</th><th>PIC</th><th>ETA / Ngày xong</th><th>Trạng thái</th><th>Kết quả / Việc cần xác nhận</th></tr></thead><tbody>'+out+'</tbody></table>'+(note?'<div class="note">'+note+'</div>':'')+'</div>'}).join('')
+}
+filter.onchange=draw;draw()
+</script>
+
+</body></html>
