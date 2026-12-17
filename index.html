@@ -104,12 +104,41 @@ h1 span{color:var(--blue)}
 .blk-title{font-size:13px;font-weight:700;color:var(--soft);letter-spacing:.04em;margin:0 0 4px}
 @media(max-width:640px){.tl,.phases{min-width:0}.tl{grid-template-columns:1fr;gap:18px}.st .ln{display:none}.phases{grid-template-columns:1fr;gap:10px}}
 @media(max-width:860px){h1{font-size:30px}.asks,.cols{grid-template-columns:1fr}}
+#timeline-mpt{scroll-margin-top:16px}
+#timeline-mpt .sec-h{flex-wrap:wrap;justify-content:space-between}
+.plan-list{list-style:none;padding:0;margin:14px 0}
+.plan-list li{display:grid;grid-template-columns:175px 1fr 176px;gap:18px;padding:14px 12px;border-top:1px solid var(--line);font-size:14px}
+.plan-list b{color:var(--blue-d);font-variant-numeric:tabular-nums}
+.plan-list small{font-size:13px;color:var(--muted)}
+.plan-list .launch{background:var(--blue-bg);border-radius:10px;color:var(--blue-d)}
+.archive summary{cursor:pointer;color:var(--blue-d);font-weight:700;padding:16px 0}
+@media(max-width:760px){.plan-list li{grid-template-columns:1fr;gap:4px;padding:14px 6px}.wrap{padding:24px 12px}.plan-list .launch{padding:14px 10px}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="eyebrow">VOICE BRANDNAME · PROJECT STATUS</div>
   <h1>Đồng bộ Voice Brandname <span>LONGCHAU</span></h1>
+  <section class="card sec" id="timeline-mpt">
+    <div class="sec-h"><h2>Timeline dự kiến · MPT</h2><span class="pill">267 đầu số mới</span></div>
+    <div class="body">
+      <p><b>Go-live dự kiến ngày 15/01/2027.</b> Tiến độ theo đề xuất của MPT, phụ thuộc thời điểm nhận đủ hồ sơ và kết quả phê duyệt của từng nhà mạng.</p>
+      <ol class="plan-list">
+        <li><b>15–16/12/2026</b><span>Chuẩn bị và gửi FRT hồ sơ đăng ký mới, công văn Whitelist và hồ sơ hủy 50 đầu số.</span><small>MPT</small></li>
+        <li><b>17–18/12/2026</b><span>Xác nhận danh sách hủy, trình ký và gửi lại hồ sơ cho MPT chậm nhất ngày 18/12.</span><small>FRT</small></li>
+        <li><b>21–23/12/2026</b><span>Hoàn tất hủy 50 đầu số trước 24/12 để ngừng tính phí từ tháng 01/2027.</span><small>MPT, nhà mạng</small></li>
+        <li><b>21–30/12/2026</b><span>Đăng ký 267 đầu số mới, Voice Brandname và Whitelist. Phối hợp xác thực thuê bao theo từng nhà mạng.</span><small>MPT, FRT, nhà mạng</small></li>
+        <li><b>04–08/01/2027</b><span>Cấu hình, phân bổ đầu số, tách account ECOM VAC và ECOM LAB, thực hiện UAT theo nhóm nghiệp vụ.</span><small>MPT, FRT</small></li>
+        <li><b>11–14/01/2027</b><span>Xử lý lỗi, chốt danh sách đủ điều kiện Go-live và danh sách tiếp tục dùng số cũ.</span><small>MPT, FRT</small></li>
+        <li class="launch"><b>15/01/2027</b><span><strong>Go-live dự kiến</strong> · Chuyển sang LONGCHAU cho các nhóm đủ điều kiện.</span><small>MPT, FRT</small></li>
+        <li><b>15/01–14/02/2027</b><span>Vận hành song song đầu số cũ và mới. Kiểm tra kết nối, chất lượng thoại và tên hiển thị trên từng nhà mạng.</span><small>MPT, FRT</small></li>
+        <li><b>15–23/02/2027</b><span>Nghiệm thu và hủy các số cũ đã được thay thế theo danh sách FRT duyệt trước 24/02 để ngừng tính phí từ tháng 03/2027.</span><small>FRT, MPT, nhà mạng</small></li>
+      </ol>
+      <p><b>Whitelist Viettel</b> · 28 số đang được đề xuất. Nếu chưa được duyệt kịp, MPT sẽ kiểm tra khả năng dùng như thuê bao thường. Nhóm chưa đủ điều kiện tiếp tục dùng số cũ và chuyển đổi bổ sung sau.</p>
+    </div>
+  </section>
+  <details class="archive sec">
+  <summary>Xem kế hoạch MPT và FTI ngày 27/11/2026 (bản cũ)</summary>
   <div class="meta">
     <span class="pill">Cập nhật: <b>27/11/2026</b></span>
     <span class="pill warn"><i></i>Chờ BU chốt số lượng</span>
@@ -155,7 +184,7 @@ h1 span{color:var(--blue)}
       <div class="tlw">
         <div class="tl">
           <div class="st done"><div class="row"><span class="num">1</span><span class="ln"></span></div><div class="d">26/11</div><span class="chip c-done">Done</span><div class="lb">Chọn phương án</div><div class="ds">BU chọn tách account trên bộ đầu số hiện có.</div></div>
-          <div class="st now"><div class="row"><span class="num">2</span><span class="ln"></span></div><div class="d">27/11 <span class="today">Hôm nay</span></div><span class="chip c-wait">In progress</span><div class="lb">Chốt số lượng đầu số</div><div class="ds">MPT và FTI đã đề xuất 27/11. Bước này xong khi BU chốt số lượng (ngày N).</div></div>
+          <div class="st now"><div class="row"><span class="num">2</span><span class="ln"></span></div><div class="d">27/11 </div><span class="chip c-wait">In progress</span><div class="lb">Chốt số lượng đầu số</div><div class="ds">MPT và FTI đã đề xuất 27/11. Bước này xong khi BU chốt số lượng (ngày N).</div></div>
           <div class="st plan"><div class="row"><span class="num">3</span><span class="ln"></span></div><div class="d">Từ ngày N</div><span class="chip c-plan">Planned</span><div class="lb">Lập hồ sơ, trình ký</div><div class="ds">N là ngày BU chốt số lượng. MPT, FTI lập hồ sơ; BU nhận và trình ký. Đối tác chưa báo thời gian.</div></div>
           <div class="st plan"><div class="row"><span class="num">4</span><span class="ln"></span></div><div class="d">+5–10 ngày làm việc</div><span class="chip c-plan">Planned</span><div class="lb">Nhà mạng duyệt, go-live</div><div class="ds">Theo MPT: Vinaphone khoảng 5 ngày làm việc; Viettel, Mobifone khoảng 7–10 ngày làm việc. Theo FTI: 1–2 tuần kể từ khi nhận đủ hồ sơ. Sau đó cuộc gọi outbound hiển thị LONGCHAU.</div></div>
         </div>
@@ -201,6 +230,7 @@ h1 span{color:var(--blue)}
       </div>
     </div>
   </div>
+  </details>
 </div>
 </body>
 </html>
