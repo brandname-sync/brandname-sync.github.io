@@ -16,7 +16,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#102854;font:16px/1.42 Arial,sans-serif}header,footer,.ph{display:flex;align-items:center;justify-content:space-between}header{background:#eaf1ff;padding:15px 24px;font-weight:bold;font-size:22px}small{font-size:14px;color:#49628e}main{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0 18px}article{padding:0 22px;--c:#657799;--b:#eff3f9;--f:#4a5f82}article:first-child{--c:#205af3;--b:#e7f7ee;--f:#11753e}article:nth-child(2){--c:#c05a04;--b:#fff2e4;--f:#a64c00}i{display:flex;align-items:center;position:relative;color:var(--c);font-style:normal;font-weight:bold}i b{width:32px;height:32px;text-align:center;line-height:28px;border:2px solid;border-radius:50%}article:first-child i b{background:#205af3;color:#fff;border-color:#205af3}article:not(:last-child) i:after{position:absolute;left:41px;right:-36px;content:'';height:2px;background:#c7d2e7}article:first-child i:after{background:#205af3}h2{margin:12px 0 7px;color:var(--c);font-size:21px}span{display:inline-block;font-weight:bold;background:var(--b);color:var(--f);padding:3px 9px;font-size:14px;border-radius:4px}h3{font-size:18px;margin:12px 0 5px}p{margin:0;color:#435574}.ph{gap:8px;margin:0 20px}.ph div{flex:1;background:#e6eeff;padding:9px 16px;font-weight:bold;color:#214994}.ph div+div{background:#edf1f7;color:#475c7c}section{margin:15px 22px;display:grid;gap:6px;font-size:15px}section b{display:inline-block;width:118px}footer{font-size:13px;background:#f5f7fa;color:#536580;padding:9px 22px}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head><body><div id="bar"><label for="view">Nội dung</label><select id="view"><option value="timeline">Timeline &amp; Task list</option><option value="bang-gia">Bảng giá đầu số mới</option></select></div><div id="main-view"><div class="tcard"><header id="timeline-mpt">Timeline dự kiến · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 24.12.2026</small></header>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head><body><div id="bar"><label for="view">Nội dung</label><select id="view"><option value="timeline">Timeline &amp; Task list</option><option value="bang-gia">Bảng giá đầu số mới</option><option value="sms">SMS Brandname</option></select></div><div id="main-view"><div class="tcard"><header id="timeline-mpt">Timeline dự kiến · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 24.12.2026</small></header>
 <main>
 <article><i><b>1</b></i><h2>11/12/2026</h2><span>Đã chốt</span><h3>BU xác nhận nhu cầu</h3><p>BU chốt 267 số MPT, 72 số FTI, 150 số FCI VoiceBOT TC, người xác thực và nhu cầu thanh lý 50 số tại MPT.</p></article>
 <article><i><b>2</b></i><h2>15–18/12/2026</h2><span>In Process</span><h3>Hoàn thiện hồ sơ MPT và FTI</h3><p>FRT đã gửi giấy tờ cho MPT và FTI. Chờ đối tác kiểm tra và lập hồ sơ trình ký.</p></article>
@@ -187,11 +187,72 @@ document.querySelectorAll('#tasks button').forEach((b,i)=>b.onclick=()=>draw(i-1
 <div class="card sec"><div class="sec-h" ><h2>Giá MPT theo nhà mạng</h2><span class="no">01</span></div><div class="body"><div class="tw"><table class="mt"><tr><th>Nhà mạng</th><th>Số lượng</th><th>Khởi tạo/số</th><th>Tổng khởi tạo</th><th>Duy trì/số/tháng</th><th>Tổng duy trì/tháng</th><th>Cước nội mạng/phút</th></tr><tr><td>Viettel</td><td>140</td><td>55.000</td><td>7.700.000</td><td>45.000</td><td>6.300.000</td><td>330–350</td></tr><tr><td>MobiFone</td><td>74</td><td>55.000</td><td>4.070.000</td><td>45.000</td><td>3.330.000</td><td>330–350</td></tr><tr><td>VinaPhone</td><td>53</td><td>32.000</td><td>1.696.000</td><td>27.000</td><td>1.431.000</td><td>330–350</td></tr><tr class="tt"><td>Tổng</td><td>267</td><td></td><td>13.466.000</td><td></td><td>11.061.000</td><td></td></tr></table></div></div></div>
 <div class="card sec"><div class="sec-h" style="background:var(--purple-bg)"><h2>Giá FTI theo nhà mạng</h2><span class="no">02</span></div><div class="body"><div class="tw"><table class="mt"><tr><th>Nhà mạng</th><th>Số lượng</th><th>Khởi tạo/số</th><th>Tổng khởi tạo</th><th>Duy trì/số/tháng</th><th>Tổng duy trì/tháng</th><th>Cước nội mạng/phút</th></tr><tr><td>Viettel</td><td>42</td><td>60.000</td><td>2.520.000</td><td>50.000</td><td>2.100.000</td><td>380</td></tr><tr><td>MobiFone</td><td>15</td><td>100.000</td><td>1.500.000</td><td>50.000</td><td>750.000</td><td>410</td></tr><tr><td>VinaPhone</td><td>15</td><td>75.000</td><td>1.125.000</td><td>30.000</td><td>450.000</td><td>400</td></tr><tr class="tt"><td>Tổng</td><td>72</td><td></td><td>5.145.000</td><td></td><td>3.300.000</td><td></td></tr></table></div></div></div>
 <div class="card sec"><div class="sec-h" ><h2>Chi phí theo account</h2><span class="no">03</span></div><div class="body"><div class="tw"><table class="mt"><tr><th>Đối tác</th><th class="l">Account</th><th>Viettel</th><th>MobiFone</th><th>VinaPhone</th><th>Tổng số</th><th>Khởi tạo</th><th>Duy trì/tháng</th></tr><tr><td>MPT</td><td class="l">LC247</td><td>9</td><td>3</td><td>3</td><td><b>15</b></td><td>756.000</td><td>621.000</td></tr><tr><td>MPT</td><td class="l">ECOM NT</td><td>63</td><td>43</td><td>33</td><td><b>139</b></td><td>6.886.000</td><td>5.661.000</td></tr><tr><td>MPT</td><td class="l">ECOM VAC</td><td>53</td><td>23</td><td>12</td><td><b>88</b></td><td>4.564.000</td><td>3.744.000</td></tr><tr><td>MPT</td><td class="l">ECOM LAB</td><td>15</td><td>5</td><td>5</td><td><b>25</b></td><td>1.260.000</td><td>1.035.000</td></tr><tr class="sub"><td>MPT</td><td class="l">Tổng</td><td>140</td><td>74</td><td>53</td><td>267</td><td>13.466.000</td><td>11.061.000</td></tr><tr><td>FTI</td><td class="l">LC247</td><td>6</td><td>2</td><td>2</td><td><b>10</b></td><td>710.000</td><td>460.000</td></tr><tr><td>FTI</td><td class="l">ECOM NT</td><td>15</td><td>5</td><td>5</td><td><b>25</b></td><td>1.775.000</td><td>1.150.000</td></tr><tr><td>FTI</td><td class="l">ECOM VAC</td><td>9</td><td>3</td><td>3</td><td><b>15</b></td><td>1.065.000</td><td>690.000</td></tr><tr><td>FTI</td><td class="l">ECOM LAB</td><td>6</td><td>2</td><td>2</td><td><b>10</b></td><td>710.000</td><td>460.000</td></tr><tr><td>FTI</td><td class="l">BS My</td><td>6</td><td>3</td><td>3</td><td><b>12</b></td><td>885.000</td><td>540.000</td></tr><tr class="sub"><td>FTI</td><td class="l">Tổng</td><td>42</td><td>15</td><td>15</td><td>72</td><td>5.145.000</td><td>3.300.000</td></tr><tr class="sub all"><td>Tổng</td><td></td><td>182</td><td>89</td><td>68</td><td>339</td><td>18.611.000</td><td>14.361.000</td></tr></table></div></div></div></div>
+<style>
+#sms{font-variant-numeric:tabular-nums;color:var(--ink)}
+#sms .stamp{font-size:13px;font-weight:700;letter-spacing:.05em;color:var(--blue)}
+#sms h1{font-size:clamp(26px,3vw,40px);line-height:1.2;letter-spacing:-.025em;margin:7px 0 22px;font-weight:800}
+#sms h1 strong{color:var(--blue)}
+#sms .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+#sms .box{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #123e8610}
+#sms .stats .box{padding:20px 22px;font-weight:600;font-size:15px}
+#sms .stats .total{background:#164ed6;color:white}
+#sms .metric{display:flex;align-items:baseline;gap:10px;font-size:32px;font-weight:800;margin:6px 0}
+#sms small{font-size:13px;font-weight:500;color:var(--muted)}
+#sms .total small{color:#ecf4ff}
+#sms .rail{height:7px;background:#eaf0fa;border-radius:8px;margin:4px 0 12px}
+#sms .total .rail{background:#ffffff42}
+#sms .rail div{height:100%;border-radius:8px}
+#sms h2{margin:0;padding:18px 22px;font-size:19px;background:var(--blue-bg);color:var(--ink)}
+#sms table{width:100%;border-collapse:collapse;font-size:14px;table-layout:auto;min-width:0}
+#sms th,#sms td{background:none;text-align:right;padding:15px 18px;border:0;border-bottom:1px solid var(--line);color:inherit;white-space:nowrap}
+#sms th{font-size:13px;color:var(--muted);font-weight:600}
+#sms tr>:first-child{text-align:left;font-weight:700}
+#sms tbody tr:last-child{background:#eef5ff;color:#1047bd;font-weight:700}
+#sms td.up{color:#087654;font-weight:700}
+#sms td.down{color:#a34517}
+#sms .foot{padding:16px 20px;color:var(--muted);font-size:13px;line-height:1.7}
+#sms .scroll{overflow:auto}
+@media(max-width:850px){
+#sms .stats{grid-template-columns:1fr 1fr;gap:10px}
+#sms .stats .total{grid-column:1/-1}
+#sms .stats .box{padding:14px;font-size:14px}
+#sms .metric{flex-wrap:wrap;font-size:24px;gap:0 10px}
+#sms small{font-size:12px}
+#sms table,#sms tbody{display:block}
+#sms thead{display:none}
+#sms tr{display:grid;grid-template-columns:1fr 1fr;padding:12px 16px;gap:6px;border-bottom:1px solid var(--line)}
+#sms td{display:block;text-align:left;border:none;padding:0;font-size:13px}
+#sms td:first-child{grid-column:1/-1;font-size:16px}
+#sms td:before{content:attr(data-title);display:block;color:var(--muted);font-size:11px;font-weight:500}
+#sms td:last-child{grid-column:1/-1}
+#sms td:last-child:before{display:inline;margin-right:8px}
+}
+</style>
+<div id="sms" hidden>
+<div class="stamp">SMS BRANDNAME &nbsp; / &nbsp; CẬP NHẬT 24.12.2026</div>
+<h1>Tiến độ duyệt SMS template <strong>LONGCHAU</strong></h1>
+<div class="stats"><div class="box total">Tổng lượt duyệt · 23/12<div class="metric">36,3% <small>155/427</small></div><div class="rail"><div style="width:36.3%;background:#fff"></div></div><small>Tăng 42 lượt so với 17/12 (+9,8 điểm %)</small></div>
+<div class="box ">FTI<div class="metric">39,0% <small>83/213</small></div><div class="rail"><div style="width:39.0%;background:#1d5bf0"></div></div><small>Tăng 42 lượt · Còn 130 template</small></div>
+<div class="box ">Infobip<div class="metric">33,6% <small>72/214</small></div><div class="rail"><div style="width:33.6%;background:#8454ce"></div></div><small>Không đổi · Còn 142 template</small></div>
+</div><div class="box"><h2>Tiến độ theo ngày</h2><div class="scroll"><table><thead><tr><th scope="col">Ngày</th><th scope="col">FTI</th><th scope="col">Infobip</th><th scope="col">Tổng lượt duyệt</th><th scope="col">Tỷ lệ chung</th><th scope="col">So với kỳ trước (điểm %)</th></tr></thead><tbody>
+<tr><td data-title="" class="">26/11</td><td data-title="FTI" class="">5/202 (2,5%)</td><td data-title="Infobip" class="">0/202 (0,0%)</td><td data-title="Tổng lượt duyệt" class="">5/404</td><td data-title="Tỷ lệ chung" class="">1,2%</td><td data-title="So với kỳ trước (điểm %)" class="">—</td></tr>
+<tr><td data-title="" class="">03/12</td><td data-title="FTI" class="">25/213 (11,7%)</td><td data-title="Infobip" class="">19/213 (8,9%)</td><td data-title="Tổng lượt duyệt" class="">44/426</td><td data-title="Tỷ lệ chung" class="">10,3%</td><td data-title="So với kỳ trước (điểm %)" class="up">+9,1</td></tr>
+<tr><td data-title="" class="">11/12</td><td data-title="FTI" class="">41/213 (19,2%)</td><td data-title="Infobip" class="">72/213 (33,8%)</td><td data-title="Tổng lượt duyệt" class="">113/426</td><td data-title="Tỷ lệ chung" class="">26,5%</td><td data-title="So với kỳ trước (điểm %)" class="up">+16,2</td></tr>
+<tr><td data-title="" class="">16/12</td><td data-title="FTI" class="">41/214 (19,2%)</td><td data-title="Infobip" class="">72/214 (33,6%)</td><td data-title="Tổng lượt duyệt" class="">113/428</td><td data-title="Tỷ lệ chung" class="">26,4%</td><td data-title="So với kỳ trước (điểm %)" class="down">−0,1</td></tr>
+<tr><td data-title="" class="">17/12</td><td data-title="FTI" class="">41/213 (19,2%)</td><td data-title="Infobip" class="">72/214 (33,6%)</td><td data-title="Tổng lượt duyệt" class="">113/427</td><td data-title="Tỷ lệ chung" class="">26,5%</td><td data-title="So với kỳ trước (điểm %)" class="up">+0,1</td></tr>
+<tr><td data-title="" class="">23/12</td><td data-title="FTI" class="">83/213 (39,0%)</td><td data-title="Infobip" class="">72/214 (33,6%)</td><td data-title="Tổng lượt duyệt" class="">155/427</td><td data-title="Tỷ lệ chung" class="">36,3%</td><td data-title="So với kỳ trước (điểm %)" class="up">+9,8</td></tr>
+</tbody></table></div><div class="foot">Tỷ lệ chung tính theo tổng lượt duyệt của hai đối tác. Ngày 17/12, tổng số template tại FTI giảm từ 214 xuống 213 nên tỷ lệ chung tăng nhẹ dù số lượt duyệt giữ nguyên.</div></div></div>
 <script>
 const view=document.getElementById('view')
-function show(){const p=view.value==='bang-gia';document.getElementById('prices').hidden=!p;document.getElementById('main-view').hidden=p}
-function fromHash(){view.value=location.hash==='#bang-gia'?'bang-gia':'timeline';show()}
-view.onchange=()=>{history.replaceState(null,'',view.value==='bang-gia'?'#bang-gia':location.pathname);show()}
+function show(){
+ const mode=view.value
+ document.getElementById('prices').hidden=mode!=='bang-gia'
+ document.getElementById('main-view').hidden=mode!=='timeline'
+ document.getElementById('sms').hidden=mode!=='sms'
+ document.title=mode==='sms'?'SMS Brandname LONGCHAU | Tiến độ duyệt template':'Project Status – Đồng bộ Voice Brandname LONGCHAU'
+}
+function fromHash(){view.value=['#bang-gia','#sms'].includes(location.hash)?location.hash.slice(1):'timeline';show()}
+view.onchange=()=>{history.replaceState(null,'',view.value==='timeline'?location.pathname:'#'+view.value);show()}
 addEventListener('hashchange',fromHash);fromHash()
 </script>
 </body></html>
