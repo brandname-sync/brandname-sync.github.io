@@ -16,7 +16,26 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#102854;font:16px/1.42 Arial,sans-serif}header,footer,.ph{display:flex;align-items:center;justify-content:space-between}header{background:#eaf1ff;padding:15px 24px;font-weight:bold;font-size:22px}small{font-size:14px;color:#49628e}main{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0 18px}article{padding:0 22px;--c:#657799;--b:#eff3f9;--f:#4a5f82}article:first-child{--c:#205af3;--b:#e7f7ee;--f:#11753e}article:nth-child(2){--c:#c05a04;--b:#fff2e4;--f:#a64c00}i{display:flex;align-items:center;position:relative;color:var(--c);font-style:normal;font-weight:bold}i b{width:32px;height:32px;text-align:center;line-height:28px;border:2px solid;border-radius:50%}article:first-child i b{background:#205af3;color:#fff;border-color:#205af3}article:not(:last-child) i:after{position:absolute;left:41px;right:-36px;content:'';height:2px;background:#c7d2e7}article:first-child i:after{background:#205af3}h2{margin:12px 0 7px;color:var(--c);font-size:21px}span{display:inline-block;font-weight:bold;background:var(--b);color:var(--f);padding:3px 9px;font-size:14px;border-radius:4px}h3{font-size:18px;margin:12px 0 5px}p{margin:0;color:#435574}.ph{gap:8px;margin:0 20px}.ph div{flex:1;background:#e6eeff;padding:9px 16px;font-weight:bold;color:#214994}.ph div+div{background:#edf1f7;color:#475c7c}section{margin:15px 22px;display:grid;gap:6px;font-size:15px}section b{display:inline-block;width:118px}footer{font-size:13px;background:#f5f7fa;color:#536580;padding:9px 22px}
 </style>
-</head><body><header id="timeline-mpt">Timeline dự kiến · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 17.12.2026</small></header>
+<style>
+#bar{display:flex;align-items:center;gap:10px;padding:12px 24px;border-bottom:1px solid #d6e0ef;font-size:15px;color:#52647d}
+#bar select{font:bold 15px Arial,sans-serif;color:#173970;background:#fff;border:1px solid #c7d4e9;border-radius:6px;padding:8px 12px;cursor:pointer;max-width:100%}
+#bar select:focus-visible{outline:3px solid #89aaff}
+#bar+div>header{border-radius:0}
+.phd{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px;background:#eaf1ff;padding:15px 24px;font-weight:bold;font-size:22px}
+.pin{padding:18px 22px 22px}.pin .pu{font-size:14px;margin-bottom:12px}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.kp .card{border:1px solid #d6e0ef;border-radius:8px;padding:12px 14px}
+.kp .k,.kp .s{font-size:13px;color:#52647d}.kp .v{font-size:24px;font-weight:bold;margin:3px 0;font-variant-numeric:tabular-nums}
+.pblk{border:1px solid #d6e0ef;border-radius:8px;overflow:hidden;margin-bottom:20px}
+.ptt{background:#eaf1ff;border-left:5px solid #2259dc;padding:11px 14px;font-weight:bold;font-size:18px}
+.ptw{overflow-x:auto}.mt{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+.mt th,.mt td{padding:9px 14px;text-align:right;border-top:1px solid #dfe6f1;white-space:nowrap}
+.mt th{color:#485e7d;font-size:13px;background:#f6f8fc}.mt th:first-child,.mt td:first-child,.mt .l{text-align:left}
+.mt .tt td,.mt .sub td{font-weight:bold;background:#f1f6ff}.mt .all td{background:#dbe7ff}
+@media(max-width:970px){.kp{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){#bar{padding:12px 14px}#bar select{flex:1;min-width:0}.phd{font-size:19px;padding:15px}.pin{padding:14px}.kp .v{font-size:19px}.kp .card{padding:10px}.mt th,.mt td{padding:9px 10px}}
+</style>
+</head><body><div id="bar"><label for="view">Nội dung</label><select id="view"><option value="timeline">Timeline &amp; Task list</option><option value="bang-gia">Bảng giá đầu số mới</option></select></div><div id="main-view"><header id="timeline-mpt">Timeline dự kiến · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 17.12.2026</small></header>
 <main>
 <article><i><b>1</b></i><h2>11/12/2026</h2><span>Đã chốt</span><h3>BU xác nhận nhu cầu</h3><p>BU chốt 267 số MPT, 72 số FTI, người xác thực và nhu cầu thanh lý 50 số tại MPT.</p></article>
 <article><i><b>2</b></i><h2>15–18/12/2026</h2><span>Cần xác nhận</span><h3>MPT và FRT bàn giao hồ sơ</h3><p>MPT dự kiến gửi hồ sơ ngày 15–16/12. FRT xác nhận danh sách hủy, ký và gửi lại chậm nhất ngày 18/12.</p></article>
@@ -96,4 +115,19 @@ return '<div class="block" id="'+name+'"><div class="head"><b>'+name+'</b><i>'+d
 filter.onchange=draw;draw()
 </script>
 
+</div>
+<div id="prices" hidden>
+<div class="phd">Bảng giá đầu số mới · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 24.12.2026</small></div>
+<div class="pin"><p class="pu">Đơn vị: VNĐ, chưa gồm VAT 10% và cước gọi</p>
+<div class="kp"><div class="card"><div class="k">Đầu số mới</div><div class="v">339</div><div class="s">MPT 267 · FTI 72</div></div><div class="card"><div class="k">Khởi tạo, trả một lần</div><div class="v">18.611.000</div><div class="s">MPT 13.466.000 · FTI 5.145.000</div></div><div class="card"><div class="k">Duy trì mỗi tháng</div><div class="v">14.361.000</div><div class="s">MPT 11.061.000 · FTI 3.300.000</div></div><div class="card"><div class="k">Tháng đầu, số mới</div><div class="v">32.972.000</div><div class="s">Gồm VAT: 36.269.200</div></div></div>
+<div class="pblk"><div class="ptt">Giá MPT theo nhà mạng</div><div class="ptw"><table class="mt"><tr><th>Nhà mạng</th><th>Số lượng</th><th>Khởi tạo/số</th><th>Tổng khởi tạo</th><th>Duy trì/số/tháng</th><th>Tổng duy trì/tháng</th><th>Cước nội mạng/phút</th></tr><tr><td>Viettel</td><td>140</td><td>55.000</td><td>7.700.000</td><td>45.000</td><td>6.300.000</td><td>330–350</td></tr><tr><td>MobiFone</td><td>74</td><td>55.000</td><td>4.070.000</td><td>45.000</td><td>3.330.000</td><td>330–350</td></tr><tr><td>VinaPhone</td><td>53</td><td>32.000</td><td>1.696.000</td><td>27.000</td><td>1.431.000</td><td>330–350</td></tr><tr class="tt"><td>Tổng</td><td>267</td><td></td><td>13.466.000</td><td></td><td>11.061.000</td><td></td></tr></table></div></div>
+<div class="pblk"><div class="ptt">Giá FTI theo nhà mạng</div><div class="ptw"><table class="mt"><tr><th>Nhà mạng</th><th>Số lượng</th><th>Khởi tạo/số</th><th>Tổng khởi tạo</th><th>Duy trì/số/tháng</th><th>Tổng duy trì/tháng</th><th>Cước nội mạng/phút</th></tr><tr><td>Viettel</td><td>42</td><td>60.000</td><td>2.520.000</td><td>50.000</td><td>2.100.000</td><td>380</td></tr><tr><td>MobiFone</td><td>15</td><td>100.000</td><td>1.500.000</td><td>50.000</td><td>750.000</td><td>410</td></tr><tr><td>VinaPhone</td><td>15</td><td>75.000</td><td>1.125.000</td><td>30.000</td><td>450.000</td><td>400</td></tr><tr class="tt"><td>Tổng</td><td>72</td><td></td><td>5.145.000</td><td></td><td>3.300.000</td><td></td></tr></table></div></div>
+<div class="pblk"><div class="ptt">Chi phí theo account</div><div class="ptw"><table class="mt"><tr><th>Đối tác</th><th class="l">Account</th><th>Viettel</th><th>MobiFone</th><th>VinaPhone</th><th>Tổng số</th><th>Khởi tạo</th><th>Duy trì/tháng</th></tr><tr><td>MPT</td><td class="l">LC247</td><td>9</td><td>3</td><td>3</td><td><b>15</b></td><td>756.000</td><td>621.000</td></tr><tr><td>MPT</td><td class="l">ECOM NT</td><td>63</td><td>43</td><td>33</td><td><b>139</b></td><td>6.886.000</td><td>5.661.000</td></tr><tr><td>MPT</td><td class="l">ECOM VAC</td><td>53</td><td>23</td><td>12</td><td><b>88</b></td><td>4.564.000</td><td>3.744.000</td></tr><tr><td>MPT</td><td class="l">ECOM LAB</td><td>15</td><td>5</td><td>5</td><td><b>25</b></td><td>1.260.000</td><td>1.035.000</td></tr><tr class="sub"><td>MPT</td><td class="l">Tổng</td><td>140</td><td>74</td><td>53</td><td>267</td><td>13.466.000</td><td>11.061.000</td></tr><tr><td>FTI</td><td class="l">LC247</td><td>6</td><td>2</td><td>2</td><td><b>10</b></td><td>710.000</td><td>460.000</td></tr><tr><td>FTI</td><td class="l">ECOM NT</td><td>15</td><td>5</td><td>5</td><td><b>25</b></td><td>1.775.000</td><td>1.150.000</td></tr><tr><td>FTI</td><td class="l">ECOM VAC</td><td>9</td><td>3</td><td>3</td><td><b>15</b></td><td>1.065.000</td><td>690.000</td></tr><tr><td>FTI</td><td class="l">ECOM LAB</td><td>6</td><td>2</td><td>2</td><td><b>10</b></td><td>710.000</td><td>460.000</td></tr><tr><td>FTI</td><td class="l">BS My</td><td>6</td><td>3</td><td>3</td><td><b>12</b></td><td>885.000</td><td>540.000</td></tr><tr class="sub"><td>FTI</td><td class="l">Tổng</td><td>42</td><td>15</td><td>15</td><td>72</td><td>5.145.000</td><td>3.300.000</td></tr><tr class="sub all"><td>Tổng</td><td></td><td>182</td><td>89</td><td>68</td><td>339</td><td>18.611.000</td><td>14.361.000</td></tr></table></div></div></div></div>
+<script>
+const view=document.getElementById('view')
+function show(){const p=view.value==='bang-gia';document.getElementById('prices').hidden=!p;document.getElementById('main-view').hidden=p}
+function fromHash(){view.value=location.hash==='#bang-gia'?'bang-gia':'timeline';show()}
+view.onchange=()=>{history.replaceState(null,'',view.value==='bang-gia'?'#bang-gia':location.pathname);show()}
+addEventListener('hashchange',fromHash);fromHash()
+</script>
 </body></html>
