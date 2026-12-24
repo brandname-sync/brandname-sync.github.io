@@ -38,7 +38,7 @@
 </head><body><div id="bar"><label for="view">Nội dung</label><select id="view"><option value="timeline">Timeline &amp; Task list</option><option value="bang-gia">Bảng giá đầu số mới</option></select></div><div id="main-view"><header id="timeline-mpt">Timeline dự kiến · Voice Brandname LONGCHAU <small>CẬP NHẬT &nbsp; / &nbsp; 24.12.2026</small></header>
 <main>
 <article><i><b>1</b></i><h2>11/12/2026</h2><span>Đã chốt</span><h3>BU xác nhận nhu cầu</h3><p>BU chốt 267 số MPT, 72 số FTI, 150 số FCI VoiceBOT TC, người xác thực và nhu cầu thanh lý 50 số tại MPT.</p></article>
-<article><i><b>2</b></i><h2>15–18/12/2026</h2><span>In Process</span><h3>Hoàn thiện hồ sơ MPT và FTI</h3><p>FRT đã tập hợp giấy tờ cho MPT và FTI ngày 21/12. Tiếp theo là đối tác kiểm tra và lập hồ sơ trình ký.</p></article>
+<article><i><b>2</b></i><h2>15–18/12/2026</h2><span>In Process</span><h3>Hoàn thiện hồ sơ MPT và FTI</h3><p>FRT đã gửi giấy tờ cho MPT và FTI. Chờ đối tác kiểm tra và lập hồ sơ trình ký.</p></article>
 <article><i><b>3</b></i><h2>21/12/2026 – 14/01/2027</h2><span>Dự kiến</span><h3>Đăng ký và kiểm thử</h3><p>21–30/12 · Đăng ký, xác thực thuê bao và nộp Whitelist.<br>04–14/01 · Tách account, UAT và chốt nhóm đủ điều kiện.</p></article>
 <article><i><b>4</b></i><h2>15/01/2027</h2><span>Dự kiến</span><h3>MPT chuyển sang LONGCHAU</h3><p>Chỉ chuyển nhóm đủ điều kiện. Chạy song song đến 14/02. Từ 15–23/02, nghiệm thu và hủy số cũ đã thay thế.</p></article>
 </main><div class=ph><div>Giai đoạn 1 &nbsp; · &nbsp; Chốt nhu cầu và hoàn thiện hồ sơ</div><div>Giai đoạn 2 &nbsp; · &nbsp; Triển khai và nghiệm thu tại MPT</div></div>
@@ -108,8 +108,8 @@ const bu=[
 [0,'Chốt số lượng đầu số mới','BU Ecom','11/12/2026','BU xác nhận 267 số MPT, 72 số FTI và 150 số FCI VoiceBOT TC cho cụm Ecom.'],
 [0,'Chỉ định người xác thực','BU Ecom','11/12/2026','BU đã chỉ định người xác thực thuê bao mới trên cả ba nhà mạng.'],
 [0,'Xác nhận nhu cầu thanh lý','BU Ecom','11/12/2026','BU đồng ý thanh lý 24 số VAC, 1 số NT và 25 số BACSI LC247. Chờ kết quả hủy từ MPT.'],
-[1,'Giấy tờ đăng ký 267 số MPT','BU, CP','Chưa chốt','Đã tập hợp giấy tờ ngày 21/12, còn bổ sung ảnh chụp người ký. MPT nhận đủ mới lập hồ sơ đăng ký gửi FRT trình ký.'],
-[1,'Thông tin xác thực 72 số FTI','BU, CP','Chưa chốt','Đã tập hợp thông tin người xác thực ngày 21/12. FTI cần địa chỉ thường trú theo đơn vị hành chính sau sáp nhập.'],
+[1,'Giấy tờ đăng ký 267 số MPT','BU, CP','Chưa chốt','Đã gửi MPT. Chờ MPT kiểm tra, phản hồi giấy tờ cần bổ sung nếu có và lập hồ sơ đăng ký gửi FRT trình ký.'],
+[1,'Thông tin xác thực 72 số FTI','BU, CP','Chưa chốt','Đã gửi FTI. Chờ FTI kiểm tra với nhà mạng và phản hồi thông tin cần bổ sung nếu có.'],
 [2,'Tiếp nhận và trình ký hồ sơ','BU','MPT 17–18/12/2026<br>FTI chưa chốt','BU trình ký khi nhận bộ hồ sơ từ từng vendor. MPT đề xuất nhận lại hồ sơ đăng ký và hủy đã ký chậm nhất 18/12.'],
 [2,'Xác thực thuê bao mới','Đại diện FRT','MPT 21–30/12/2026<br>FTI chưa chốt','Phối hợp theo lịch từng nhà mạng.']
 ]
@@ -119,7 +119,7 @@ const prep=[
 [0,'Gửi yêu cầu bổ sung hồ sơ','MPT','15/12/2026','MPT gửi 7 nhóm giấy tờ và thông tin cần bổ sung. MPT sẽ lập bộ trình ký sau khi nhận đủ hồ sơ.']
 ]
 const plan=[
-[1,'Chuẩn bị và gửi hồ sơ trình ký','MPT','15–16/12/2026<br>Dự kiến ban đầu','MPT lập hồ sơ đăng ký sau khi nhận đủ giấy tờ từ FRT. Chưa xác nhận bàn giao bộ đăng ký, công văn Whitelist và hồ sơ hủy 50 số.'],
+[1,'Chuẩn bị và gửi hồ sơ trình ký','MPT','15–16/12/2026<br>Dự kiến ban đầu','FRT đã gửi giấy tờ, chờ MPT kiểm tra và lập hồ sơ đăng ký. Chưa xác nhận bàn giao bộ đăng ký, công văn Whitelist và hồ sơ hủy 50 số.'],
 [2,'Xác nhận danh sách hủy, ký và gửi lại','FRT','17–18/12/2026','Kiểm tra danh sách 50 số, ký và đóng dấu hồ sơ, kể cả số từng bị khóa. Chưa thấy xác nhận đã bàn giao cho MPT.'],
 [2,'Hủy 50 số đợt 1','MPT, nhà mạng','21–23/12/2026','MPT xác nhận ngày hủy và kỳ ngừng tính phí từng số. Hoàn tất trước 24/12 để ngừng phí từ tháng 01/2027. Chưa có xác nhận kết quả.'],
 [2,'Đăng ký và xác thực thuê bao','MPT, FRT, nhà mạng','21–30/12/2026','Nộp hồ sơ 267 số, Voice Brandname và đề nghị Whitelist 28 số Viettel. Xác thực theo từng nhà mạng.'],
@@ -134,7 +134,7 @@ const fti=[
 [0,'Xác nhận hỗ trợ đối soát riêng','FTI','27/11/2026','FTI xác nhận có thể tách chi phí VAC và LAB hằng tháng. Chưa chốt kỳ áp dụng.'],
 [0,'Gửi yêu cầu bổ sung hồ sơ','FTI','16/12/2026','FTI đã gửi CP danh mục thông tin người xác thực cần bổ sung cho nhà mạng.'],
 [0,'Gửi báo giá 72 số','FTI','22/12/2026','Đã gửi phí khởi tạo và phí duy trì. Báo giá có hiệu lực 15 ngày từ 22/12/2026.'],
-[1,'Hoàn thiện hồ sơ đăng ký 72 số','FTI','Chưa chốt','Khi nhận đủ thông tin người xác thực, FTI bổ sung hồ sơ để nhà mạng kiểm tra và xác nhận tính hợp lệ.'],
+[1,'Hoàn thiện hồ sơ đăng ký 72 số','FTI','Chưa chốt','FRT đã gửi thông tin người xác thực. Chờ FTI bổ sung hồ sơ để nhà mạng kiểm tra và xác nhận tính hợp lệ.'],
 [2,'Gửi bộ hồ sơ đăng ký','FTI','Chưa chốt','CP đã yêu cầu bộ hồ sơ đăng ký, chưa thấy xác nhận bàn giao.'],
 [2,'Gửi dự thảo phụ lục ECOM LAB','FTI','Chưa chốt','CP đề nghị dự thảo phụ lục bổ sung số đại diện LAB. Chưa thấy FTI gửi dự thảo.'],
 [2,'Xác nhận lịch tách VAC và LAB','FTI','Chưa chốt','Chờ lịch tách account, downtime và kỳ bắt đầu đối soát riêng định phí, biến phí từng account.'],
